@@ -1,0 +1,281 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+header.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  padding-block: 1rem;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 9999;
+}
+
+header.navbar-container .logo img {
+  width: 300px;
+}
+
+header.navbar-container .nav-list ul {
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+header.navbar-container .nav-list li {
+  list-style-type: none;
+}
+
+header.navbar-container .nav-list li a {
+  padding: 0.5rem 1.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+
+header.navbar-container .nav-list li:hover a {
+  background-color: #425c77;
+  color: white;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+article {
+  flex: 1 1 68%;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+main .content {
+  display: flex;
+  align-items: center;
+}
+
+main .content .content-description {
+  width: 100%;
+}
+
+main .content .content-description .title {
+  margin-block: 1rem;
+  font-size: 3.5rem;
+  color: #000000;
+}
+
+main .content .content-description .text-box p,
+main .content .content-description > p {
+  font-size: 1.2rem;
+  line-height: 1.7rem;
+  border: 2px solid black;
+  border-radius: 1rem;
+  padding: 20px;
+  background-color: #ffffff;
+  color: #000000;
+  margin: 0;
+}
+
+main .content .content-description button {
+  padding: 0.8rem 2.5rem;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  margin-block-start: 1rem;
+  background-color: #2d3e50;
+  font-family: 'Quicksand', sans-serif;
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 700;
+  color: whitesmoke;
+  cursor: pointer;
+  transition: all 0.15s ease-in;
+}
+
+main .content .content-description button:hover {
+  border: 3px solid #2d3e50;
+  background-color: transparent;
+  color: #2d3e50;
+}
+
+aside {
+  flex: 0 0 28%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  position: sticky;
+  top: 2rem;
+  background: radial-gradient(circle at top, #1b263b 0%, #0d1b2a 60%, #050811 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(137, 176, 217, 0.3);
+}
+
+aside .content-image img,
+aside img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(66, 135, 245, 0.4);
+}
+
+.brand-intro {
+  margin-top: 1.5rem;
+  color: #e0e6ed;
+}
+
+.brand-intro h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba(137, 176, 217, 0.5);
+}
+
+.brand-intro p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #c0d1e5;
+  margin: 0;
+}
+
+.nasa-logo-container {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.nasa-logo {
+  width: 50%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.mars-logo-container {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.mars-logo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nebula-logo-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.nebula-logo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  width: 100%;
+  margin-top: auto;
+}
+
+footer .footer-content {
+  background: linear-gradient(180deg, #2d3e50 0%, #1a2a3a 100%);
+  padding: 1.5rem 1rem;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3), 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+footer .social-media ul {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+footer .social-media li {
+  list-style-type: none;
+}
+
+footer .social-media li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+footer .social-media li a:hover {
+  color: white;
+  background-color: #89b0d9;
+  transform: scale(1.15);
+  box-shadow: 0 4px 15px rgba(137, 176, 217, 0.4);
+}
+
+footer .credit p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #c0d1e5;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+footer .credit p span {
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(137, 176, 217, 0.6);
+}
